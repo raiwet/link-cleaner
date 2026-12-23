@@ -9,10 +9,10 @@ Live at **[raiwet.ca/link-cleaner](https://raiwet.ca/link-cleaner/)**, served by
 | File | What it is |
 | --- | --- |
 | `docs/index.html` | The page |
-| `docs/style.css` | This tool's own styles |
-| `docs/clean.js` | The cleaning |
-| `docs/app.js` | The page itself |
-| `docs/icon.svg`, `docs/icon.png` | Its icon (the PNG is for home screens) |
+| `docs/assets/css/style.css` | This tool's own styles |
+| `docs/assets/js/clean.js` | The cleaning |
+| `docs/assets/js/app.js` | The page itself |
+| `docs/assets/svg/icon.svg`, `docs/assets/png/icon.png` | Its icon (the PNG is for home screens) |
 
 ## Tests
 
@@ -21,6 +21,7 @@ The tests check that it opens without errors, can be installed, works offline, o
 To run them on your own computer (needs Node):
 
 ```
+cd tests
 git clone https://github.com/raiwet/raiwet.github.io .site
 npm ci
 npx playwright install chromium
