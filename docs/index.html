@@ -56,19 +56,19 @@
 				<img class="logo" src="icon.svg" alt="">
 				<h1>Link Cleaner</h1>
 
-				<label for="in">Link to clean</label>
-				<textarea id="in" rows="4" placeholder="Paste a link, or text with links in it" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
+				<label for="original">Link to clean</label>
+				<textarea id="original" rows="4" placeholder="Paste a link, or text with links in it" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
 				<div class="row">
 					<button type="button" id="paste">Paste</button>
 					<button type="button" id="clear">Clear</button>
 				</div>
 
 				<div id="result" hidden>
-					<label for="out">Cleaned</label>
-					<textarea id="out" rows="3" readonly></textarea>
+					<label for="cleaned">Cleaned</label>
+					<textarea id="cleaned" rows="3" readonly></textarea>
 					<div class="row">
 						<button type="button" class="main" id="copy">Copy</button>
-						<a class="button" id="open" target="_blank" rel="noopener noreferrer">Open</a>
+						<a class="button" id="open-link" target="_blank" rel="noopener noreferrer">Open</a>
 					</div>
 				</div>
 				<p class="status" id="status" role="status"></p>
